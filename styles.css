@@ -3,6 +3,10 @@ body {
     background-color: rgb(59, 59, 59);
     min-height: 100dvh;
     flex-grow: 1;
+    background-image: url('images/background.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    backdrop-filter: blur(4px);
 }
 
 .navbar {
@@ -476,7 +480,7 @@ span {
     margin-top: 20px;
     flex-wrap: wrap;
     justify-content: center;
-    max-width: 1300px;
+    max-width: 1800px;
 
 }
 
@@ -485,7 +489,7 @@ span {
     font-family: "Nunito", sans-serif;
     color: white;
     height: 350px;
-    width: 280px;
+    width: 400px;
     background-color: rgb(14, 14, 14);
     border-radius: 10px;
     border: solid #8FFF00 2px;
@@ -493,6 +497,8 @@ span {
     flex-direction: column;
     padding: 10px;
 }
+
+
 
 .songtitle {
     font-size: 1.4em;
